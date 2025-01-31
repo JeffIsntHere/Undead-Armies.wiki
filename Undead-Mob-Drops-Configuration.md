@@ -18,7 +18,6 @@ Examples:
 * `item:{minecraft:air}` this is the default.
 * `item:{minecraft:green_wool}`
 * `item:{netherite_sword[enchantments={levels:{'sweeping_edge':3,'sharpness':5,'fire_aspect':2,'looting':2,'unbreaking':3,'mending':1}}]}`
-***
 
 ### Quota
 
@@ -37,7 +36,6 @@ Examples:
 * `quota:{0.0}` this is the default.
 * `quota:{0.1}`
 * `quota:{1.2}`
-***
 
 ### Reducer
 
@@ -46,7 +44,6 @@ It reduces quota additionally. Can be used to limit drop amounts.
 Examples:
 * `reducer:{1.0}` this is the default.
 * `reducer:{99999.34}` setting the number to be 1 lower than quota effectively limits the amount of drops to 1.
-***
 
 ### Minimum Power
 
