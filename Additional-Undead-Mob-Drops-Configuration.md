@@ -85,20 +85,11 @@ Make sure to put the text in undead_armies/loot
 ==== example three ====
 ```
 {
-    item:{minecraft:green_wool}
-    quota:{0.5}
-}
-{
-    item:{minecraft:red_wool}
-    quota:{0.5}
-}
-```
-==== example three ====
-```
-{
     item:{netherite_sword[enchantments={levels:{'sweeping_edge':3,'sharpness':5,'fire_aspect':2,'looting':2,'unbreaking':3,'mending':1}}]}
     quota:{1.0}
     reducer:{0.5}
     minimumPower:{2.0}
 }
 ```
+==== example three ====
+
