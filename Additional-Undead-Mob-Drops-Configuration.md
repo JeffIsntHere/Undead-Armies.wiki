@@ -2,7 +2,7 @@
 
 If there are any questions, feel free to create an issue.
 
-### Power
+## Power
 
 An estimation of how strong an undead mob is. It is calculated using this formula:
 
