@@ -1,4 +1,4 @@
-# This configuration enables undead mobs to drop loot based off how hard it is to kill them.
+This configuration enables undead mobs to drop loot based off how hard it is to kill them.
 
 If there are any questions, feel free to create an issue.
 
