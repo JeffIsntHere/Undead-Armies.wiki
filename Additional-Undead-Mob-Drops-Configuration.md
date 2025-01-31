@@ -28,6 +28,8 @@ On calculating, this value is multiplied by the mob's power.
 
 Then it is reduced by an random decimal from 0.0 to 1.0 and reduced again by the value in reducer.
 
+It will keep being reduced until it is 0 or negative.
+
 The amount of times this value is reduced will become the amount of items to be dropped. 
 
 
@@ -100,5 +102,3 @@ Make sure to put the text in undead_armies/loot
     minimumPower:{2.0}
 }
 ```
-
-***
