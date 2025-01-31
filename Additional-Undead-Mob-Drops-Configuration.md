@@ -33,10 +33,37 @@ Examples:
 * `reducer:{99999.34}` setting the number to be 1 lower than quota effectively limits the amount of drops to 1.
 ***
 
-`reducer:{}`
+`minimumPower:{}`
 
-How strong an undead mob needs to be to be able to drop this.
+How strong or how much power an undead mob needs to be to be able to drop this.
 
 Examples:
 * `minimumPower:{0.0}` this is default.
 * `minimumPower:{3.2}` 
+
+## Putting it all together
+
+Make sure to put the text in undead_armies/loot
+
+Example one:
+
+`{
+    item:{minecraft:green_wool}
+    quota:{1.0}
+}
+`
+
+In this example, minimumPower and reducer is set to default. This example makes undead mobs drop green wool when they die 100% of the time.
+
+Example two:
+`{
+    item:{minecraft:green_wool}
+    quota:{0.5}
+}
+{
+    item:{minecraft:red_wool}
+    quota:{0.5}
+}
+`
+
+In this example, minimumPower and reducer is set to default. This example makes undead mobs drop green wool when they die 100% of the time.
