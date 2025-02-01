@@ -6,7 +6,9 @@ If there are any questions, feel free to create an issue.
 
 An estimation of how strong an undead mob is. It is calculated using this formula:
 
-`(attack damage + 3) * (hp + armor point^2) * sqrt(movement speed on land + movement efficiency) / 160.0`
+`(attack damage + 3) * (hp + armor point^2) * sqrt(movement speed on land + movement efficiency) / 160`
+
+For reference, a normal zombie currently has the power of 0,75. This is a bug, it will be changed to 1 in version 1.3.2
 
 ## Configuration
 
