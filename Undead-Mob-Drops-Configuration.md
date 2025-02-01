@@ -25,12 +25,12 @@ Defined as `chance * 1/power`, it is used in calculating amount of items to be d
 
 On calculating, this value is multiplied by the mob's power. 
 
-Then it is reduced by an random decimal from 0.0 to 1.0 and reduced again by the value in reducer.
+Then it will be compared against a random decimal [the decimal is within 0.0 to 1.0 inclusive.].
+If this value is higher than the decimal, it will increase the drop amount by 1.
 
-It will keep being reduced until it is 0 or negative.
+Then the value will be reduced by that random decimal, followed up by the reducer.
 
-The amount of times this value is reduced will become the amount of items to be dropped. 
-
+This process repeats until this value is less than the random decimal.
 
 Examples:
 * `quota:{0.0}` this is the default.
@@ -43,7 +43,7 @@ It reduces quota additionally. Can be used to limit drop amounts.
 
 Examples:
 * `reducer:{1.0}` this is the default.
-* `reducer:{99999.34}` setting the number to be 1 lower than quota effectively limits the amount of drops to 1.
+* `reducer:{99999.34}` setting the number to very high values effectively limits the amount of drops to 1.
 
 ### Minimum Power
 
@@ -84,9 +84,10 @@ Make sure to put the text in undead_armies/loot
 {
     item:{netherite_sword[enchantments={levels:{'sweeping_edge':3,'sharpness':5,'fire_aspect':2,'looting':2,'unbreaking':3,'mending':1}}]}
     quota:{1.0}
-    reducer:{0.5}
+    reducer:{100000.0}
     minimumPower:{2.0}
 }
 ```
+This example effectively limits the amount of drops to 1.
 ==== example three ====
 
