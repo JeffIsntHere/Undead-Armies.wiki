@@ -89,5 +89,6 @@ Make sure to put the text in undead_armies/loot
 }
 ```
 This example effectively limits the amount of drops to 1.
+
 ==== example three ====
 
