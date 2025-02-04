@@ -1,3 +1,4 @@
+# Additional Undead Mob Drops
 ## Reload Loot
 
 `/undeadArmies reloadLoot`
@@ -19,3 +20,15 @@ Dumps additional item info
 `/undeadArmies dropAllLoot`
 
 Drops all loot that is currently loaded. Can be used to check if the correct items are being dropped.
+# Configuration
+## Reload Config
+
+`/undeadArmies reloadConfig`
+
+Reloads the configurations
+
+## Dump Config
+
+`/undeadArmies dumpConfig`
+
+Dumps all configurations currently loaded. Can be used to check if the configurations were properly set.
