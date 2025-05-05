@@ -1,6 +1,6 @@
 Run `/undeadArmies dumpConfig` command in game to get all configurations that can be changed.
 
-**If a configuration cannot be loaded, no errors will be provided instead, it will simply skip the value.**
+**If a configuration cannot be loaded, no errors will be provided instead, it will simply skip the value, and use the default one.**
 
 ## Format
 All configurations use this format:
